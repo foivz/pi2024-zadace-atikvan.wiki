@@ -73,7 +73,7 @@ Za Studentski recenziraj nije predviđeno korištenje komunikacije tehnologije i
 *	Praćenje statusa narudžbe
 *	Formiranje izvještaja na osnovu ocjena i komentara 
 
-## 2.3. Karakteristike proizvoda
+## 2.3. Karakteristike korisnika
 Studentski recenziraj namijenjen je studentima, voditelju menze i zaposlenicima. Aplikacija nije zahtjevna za korištenje ni jednoj korisničkoj skupini. Voditelj menze i zaposlenici će čitati podatke iz nje u formi izvještaja i dodavati 3 menija svaki dan dok će studenti putem nje moći naručivati i recenzirati narudžbe koji imaju i najvišu razinu informatičke pismenosti i iskustva. Učestalost korištenja softverskog rješenja bit će na dnevnoj razini i u velikoj mjeri, pogotovo od strane studenata. Ni voditelj ni zaposlenici ne smiju vidjeti osobne podatke studenata. Njima je bitno doći do konačnih izvještaja koji će im nadalje pomoći u poboljšavanju rada studentskog restorana. Studenti putem aplikacije imaju mogućnost biranja jednog od tri menija i recenziranje odabranog jela.
 
 ## 2.4. Ograničenja
