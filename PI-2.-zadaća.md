@@ -15,15 +15,15 @@ Na dijagramu slučajeva korištenja prikazani su slučajevi korištenja i njihov
 ## 2.2.1. Detaljna specifikacija slučaja Ocjenjivanje narudžbe
 Naziv| Opis
 -|-
-Naziv | Sustav će omogućiti odabir jednog od tri dnevna menija studentima.
-Kratki opis | Zaposlenik menze ručno unosi tri dnevna menija koja je izvukao iz baze podataka. Studenti mogu naručiti jedan cijeli meni.
-Sudionici | Svaki dnevni meni treba biti pohranjen u bazu podataka i vidljiv na aplikaciji od 11 do 20 sati nakon čega se briše.
-Okidači | 1
-Preduvjet | Korisnički zahtjevi, voditelj menze
-Stanje sustava nakon uspješnog izvršenja | a
-Iznimke | e
-Stanje sustava nakon pojave iznimke | e
-Standardni proces | r
+Naziv | Ocjenjivanje narudžbe
+Kratki opis | Nakon što narudžba ima status "Posluženo" u aplikaciji studentu se omogućuje recenziranje narudžbe, odnosno ocjenjivanje ocjenom 1 do 5 i neobaveznim dodatnim komentarom.
+Sudionici | Studenti
+Okidači | Studenti naručuju jedan od tri dnevna menija koji kasnije ocjenjuje.
+Preduvjet | Narudžba ima status "Posluženo" u aplikaciji.
+Stanje sustava nakon uspješnog izvršenja | Recenzija studenta pohranjena je u bazu podataka.
+Iznimke | Student nije recenzirao narudžbu unutar 24 sata od posluživanja.
+Stanje sustava nakon pojave iznimke | Studentu se onemogućava recenziranje narudžbe i nema novih podataka u bazi.
+Standardni proces | (1) Student se prijavljuje u aplikaciju. (2) Student odabire jedan od tri dostupna menija. (3) Student prati status svoje narudžbe putem aplikacije. (4) Student preuzima narudžbu kada ona ima status 
 Alternativni proces | e
 
 ## 2.2.2. Skice ekrana uključenih u Ocjenjivanje narudžbe
