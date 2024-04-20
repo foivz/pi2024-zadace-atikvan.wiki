@@ -23,8 +23,8 @@ Preduvjet | Narudžba ima status "Posluženo" u aplikaciji.
 Stanje sustava nakon uspješnog izvršenja | Recenzija studenta pohranjena je u bazu podataka.
 Iznimke | Student nije recenzirao narudžbu unutar 24 sata od posluživanja.
 Stanje sustava nakon pojave iznimke | Studentu se onemogućava recenziranje narudžbe i nema novih podataka u bazi.
-Standardni proces | (1) Student se prijavljuje u aplikaciju. (2) Student odabire jedan od tri dostupna menija. (3) Student prati status svoje narudžbe putem aplikacije. (4) Student preuzima narudžbu kada ona ima status 
-Alternativni proces | e
+Standardni proces | (1) Student se prijavljuje u aplikaciju. (2) Student odabire jedan od tri dostupna menija. (3) Student prati status svoje narudžbe putem aplikacije. (4) Student preuzima narudžbu kada ona ima status "Jelo pripremljeno". (5) Student može recenzirati narudžbu kada ona ima status "Posluženo". (6) Student recenzira narudžbu ocjenom 1-5 i neobaveznim dodatnim komentarom. (7) Sustav sprema studentovu recenziju u bazu podataka. (8) Sustav zaključava mogućnost recenziranja 24 sata nakon posluživanja.
+Alternativni proces |  (1-6) Kao standardni proces, (6') Student ne recenzira narudžbu. (7') Sustav ne sprema nikakve nove podatke u bazu. (8') Sustav onemogućuje recenziranje narudžbe nakon što ona nije ocjenjena unutar 24 sata.
 
 ## 2.2.2. Skice ekrana uključenih u Ocjenjivanje narudžbe
 
@@ -40,16 +40,16 @@ Alternativni proces | e
  
 Naziv| Opis
 -|-
-Naziv | Sustav će omogućiti odabir jednog od tri dnevna menija studentima.
-Kratki opis | Zaposlenik menze ručno unosi tri dnevna menija koja je izvukao iz baze podataka. Studenti mogu naručiti jedan cijeli meni.
-Sudionici | Svaki dnevni meni treba biti pohranjen u bazu podataka i vidljiv na aplikaciji od 11 do 20 sati nakon čega se briše.
-Okidači | 1
-Preduvjet | Korisnički zahtjevi, voditelj menze
-Stanje sustava nakon uspješnog izvršenja | a
-Iznimke | e
-Stanje sustava nakon pojave iznimke | e
-Standardni proces | r
-Alternativni proces | e
+Naziv | Izvještaj o studentskim recenzijama.
+Kratki opis | Sustav izrađuje izvještaj o studentskim recenzijama u obliku statistike na temelju u bazu pohranjenih studentskih recenzija narudžbi. Nakon izrade izvještaja, njime se koriste zaposlenici menze. Oni prema izvještaju mogu donijeti nove odluke za poboljšanje menze.
+Sudionici | Studenti, zaposlenici menze.
+Okidači | Studenti recenziraju narudžbe u sustavu koje nadalje sustav pretvara u izvještaj.
+Preduvjet | Sustav je u bazu podataka pohranio studentske recenzije.
+Stanje sustava nakon uspješnog izvršenja | Izrađen izvještaj o studentskim recenzijama kojega koriste zaposlenici menze u svrhu poboljšanja rada menze.
+Iznimke | U sustavu nema pohranjene niti jedne recenzije.
+Stanje sustava nakon pojave iznimke | Sustav ne izrađuje izvještaj o studentskim recenzijama.
+Standardni proces | (1) Studenti recenziraju narudžbe unutar 24 sata od njezinog posluživanja. (2) U bazu podataka sustava pohranjuju se novi podaci. (3) Na temelju recenzija, sustav izrađuje izvještaj o studentskim recenzijama. (4) Zaposlenici menze  koristite se izvještajima u svrhu poboljšanja kvalitete i rada.
+Alternativni proces | (1') Studenti ne recenziraju narudžbe unutar 24 sata od njezinog posluživanja. (2')  U bazu podataka sustava se ne pohranjuju novi podaci. (3') Sustav ne izrađuje novi izvještaj jer nema prethodni preduvjet. (4') Zaposlenici menze ne mogu se koristiti izvještajima u svrhu poboljšanja kvalitete i rada.
 
 ## 2.3.2. Skice ekrana uključenih u Izvještaj o studentskim recenzijama
 
