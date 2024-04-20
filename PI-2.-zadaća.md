@@ -36,6 +36,8 @@ Alternativni proces | e
 
 # 2.3. Specifikacija slučaja korištenja Izvještaj o studentskim recenzijama
 
+## 2.3.1. Detaljna specifikacija slučaja korištenja Izvještaj o studentskim recenzijama 
+ 
 Naziv| Opis
 -|-
 Naziv | Sustav će omogućiti odabir jednog od tri dnevna menija studentima.
