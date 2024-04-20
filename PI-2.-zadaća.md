@@ -12,4 +12,16 @@ Na dijagramu slučajeva korištenja prikazani su slučajevi korištenja i njihov
 
 # 2.2. Specifikacija slučaja korištenja Ocjenjivanje narudžbe
 
-## 2.2.2.1. Detaljna specifikacija slučaja Ocjenjivanje narudžbe
+## 2.2.1. Detaljna specifikacija slučaja Ocjenjivanje narudžbe
+Naziv| Opis
+-|-
+Naziv | Sustav će omogućiti odabir jednog od tri dnevna menija studentima.
+Kratki opis | Zaposlenik menze ručno unosi tri dnevna menija koja je izvukao iz baze podataka. Studenti mogu naručiti jedan cijeli meni.
+Sudionici | Svaki dnevni meni treba biti pohranjen u bazu podataka i vidljiv na aplikaciji od 11 do 20 sati nakon čega se briše.
+Okidači | 1
+Preduvjet | Korisnički zahtjevi, voditelj menze
+Stanje sustava nakon uspješnog izvršenja | a
+Iznimke | e
+Stanje sustava nakon pojave iznimke | e
+Standardni proces | r
+Alternativni proces | e
