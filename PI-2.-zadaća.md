@@ -6,3 +6,5 @@ Kolegij: Programsko inženjerstvo <br>
 Akademska godina: 2023/2024 <br>
 Autor: Ada Tikvan <br>
 Datum: 20/4/2024 <br>
+
+# 2.1. Opis slučajeva korištenja
