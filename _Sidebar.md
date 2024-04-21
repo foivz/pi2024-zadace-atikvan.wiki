@@ -1,5 +1,5 @@
 # Sadržaj
-# 1. [Uvod](https://github.com/foivz/pi2024-zadace-atikvan/wiki#1-uvod)
+# 1. [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-atikvan/wiki#2.1-opis-slučajeva-korištenja)
 ## 1.1. [Svrha](https://github.com/foivz/pi2024-zadace-atikvan/wiki#11-svrha)
 ## 1.2. [Opseg](https://github.com/foivz/pi2024-zadace-atikvan/wiki#12-opseg)
 ## 1.3. [Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-atikvan/wiki#13-definicije-akronimi-i-skra%C4%87enice)
