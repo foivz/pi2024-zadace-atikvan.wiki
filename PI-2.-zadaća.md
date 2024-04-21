@@ -35,10 +35,17 @@ Alternativni proces |  (1-6) Kao standardni proces, (6') Student ne recenzira na
 ## 2.2.3. Dijagram slijeda Ocjenjivanje narudžbe
 
 ## 2.2.4. Dijagram aktivnosti Ocjenjivanje narudžbe
-![dijagram aktivnosti 1](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/2e673400-c345-4549-ab65-321764dda837)
+![aktivnost1_novo](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/32f82466-aa29-48cf-923e-13932e083bee)
+
+Interakciju u dijagramu aktivnosti započinje student. On u sustavu odabire jedan meni. Nakon odabira sustav otvara sučelje za praćenje statusa narudžbe. Sustav mijenja statuse narudžbe. Ukoliko je status narudžbe "Posluženo" sustav omogućuje recenziranje studentu, a sve dok nije taj status sustav prikazuje daljnje statuse narudžbe i onemogućuje recenziranje. Nakon što narudžba ima status "Posluženo", student odabire narudžbu koju želi recenzirati. U slučaju da student pritisne gumb "Odustani", sustav ne pohranjuje nikakve nove podatke za tu narudžbu (null). Ako student želi recenzirati narudžbu prvo daje ocjenu da okus pa za količinu. Uz ocjene, student može napisati i komentar, a ako ne želi ostavlja prazno polje. U završnom koraku student pritišće gumb "Recenziraj" pri čemu sustav pohranjuje recenziju.
+
+
+
 
 ## 2.2.5. Dijagram klasa Ocjenjivanje narudžbe
 ![nova_klasa1](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/0cb2afcd-a37f-4335-96cd-1bfd8548bfa1)
+
+Dijagram klasa Ocjenjivanje narudžbe sadrži 6 klasa podataka.  Između klase Osoba i Student imamo generalizaciju jer je klasa Osoba poopćenje. Klasa Student sadrži JMBAG i lozinku jer student pri ulasku u sustav se mora registrirati. Nakon registracije on ostavlja recenziju koja ne bi postojala bez da ju student stvori. Recenziju ostavlja na temelju zadovoljstva svoje narudžbe koja se sastoji od jednog odabranog menija. Ukoliko recenzija postoji, ona se dohvaća i sprema u repozitorij s recenzijama.
 
 # 2.3. Specifikacija slučaja korištenja Izvještaj o studentskim recenzijama
 
