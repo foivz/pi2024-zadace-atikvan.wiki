@@ -88,3 +88,7 @@ Interakciju u dijagramu aktivnosti započinje zaposlenik menze prijavom u sustav
 # 2.5. Kompletan model podataka (ERA dijagram)
 
 
+![ERA ](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/d57d3570-b0f1-403a-8091-eb1cc4cffb34)
+
+
+ERA dijagram sadrži šest entiteta. Jedan zaposlenik menze unosi menije u formu, a svaki se meni sastoji od juhe, glavnog jela, priloga i deserta. Nadalje, meniju koji odabire student pridružuje se njegov JMBAG radi povezivanja studenta s menijem. Jedan meni može dobiti više recenzija koje sadržavaju ocjenu za okus i količinu i neobavezni dodatni komentar. Također, meni može dobiti više recenzija od više studenata pa je bitno naznačiti za svaku recenziju na kojeg se studenta i meni odnosi. Jedan meni se može pojaviti u više izvještaja. Izvještaj sadrži podatke koje je ocjene preko recenzija dobio koji meni.
