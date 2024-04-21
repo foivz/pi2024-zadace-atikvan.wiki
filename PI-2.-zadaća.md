@@ -38,7 +38,7 @@ Alternativni proces |  (1-6) Kao standardni proces, (6') Student ne recenzira na
 ![dijagram aktivnosti 1](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/2e673400-c345-4549-ab65-321764dda837)
 
 ## 2.2.5. Dijagram klasa Ocjenjivanje narudžbe
-![dijagram klasa 1](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/a29da090-8017-402c-b113-ce26cba36d68)
+![nova_klasa1](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/0cb2afcd-a37f-4335-96cd-1bfd8548bfa1)
 
 # 2.3. Specifikacija slučaja korištenja Izvještaj o studentskim recenzijama
 
@@ -68,10 +68,12 @@ Alternativni proces | (1') Studenti ne recenziraju narudžbe unutar 24 sata od n
 ![dijagram aktivnosti 2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/e293cbc2-7054-4fd6-a0c4-014fe8d69c0e)
 
 ## 2.3.5. Dijagram klasa Izvještaj o kvaliteti menze
-![dijagram klasa 2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/465ec641-7151-421e-87fd-6157736c535b)
+![nova klasa2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/c42de759-3ca5-4d39-bb09-726fa31f861c)
+
 
 # 2.4. Kompletan dijagram klasa
-![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/3ea68d96-3bdb-420a-b473-2df22dc54238)
+![nova klasa3](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/8286b7d1-c096-4110-8699-321cc57bbd0c)
+
 
 # 2.5. Kompletan model podataka (ERA dijagram)
 
