@@ -74,9 +74,12 @@ Alternativni proces | (1') Studenti ne recenziraju narudžbe unutar 24 sata od n
 ## 2.3.4. Dijagram aktivnosti Izvještaj o kvaliteti menze
 ![dijagram aktivnosti 2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/e293cbc2-7054-4fd6-a0c4-014fe8d69c0e)
 
+Interakciju u dijagramu aktivnosti započinje zaposlenik menze prijavom u sustav. Nakon prijave odabire gumb na kojem se nalazi Izvještaj o kvaliteti menze. Sustav otvara sučelje za izvještaj. Novi se izvještaj izrađuje tako da prvo dohvaća nove recenzije. Ako novih recenzija nema, sustav ispisuje poruku o nepostojanju novih izvještaja. Ako pak one postoje, sustav obrađuje nove recenzije i izrađuje novi izvještaj. Rezultat ove aktivnosti je prikazivanje novog izvještaja kojeg zaposlenici menze dobivaju na korištenje u svrhu poboljšanja kvalitete menze.
+
 ## 2.3.5. Dijagram klasa Izvještaj o kvaliteti menze
 ![nova klasa2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/c42de759-3ca5-4d39-bb09-726fa31f861c)
 
+ Dijagram klasa Izvještaj o kvaliteti menze sadrži četiri klase. Kao i u prethodnom dijagramu klasa, između klasa Osoba i Zaposlenik imamo generalizacije jer je klasa Osoba poopćenje. Klasa zaposlenik zahtjeva nove izvještaje koji prikazuju jelo i njegovu ocjenu na temelju pohranjenih recenzija u repozitoriju.
 
 # 2.4. Kompletan dijagram klasa
 ![nova klasa3](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/8286b7d1-c096-4110-8699-321cc57bbd0c)
