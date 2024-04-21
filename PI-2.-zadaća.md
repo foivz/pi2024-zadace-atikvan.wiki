@@ -33,7 +33,9 @@ Alternativni proces |  (1-6) Kao standardni proces, (6') Student ne recenzira na
 ![pi4](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/69ff84d9-dd19-4808-bd5f-a6376efeb1a6)
 
 ## 2.2.3. Dijagram slijeda Ocjenjivanje narudžbe
+![ds2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/5771b79a-b81b-400e-bb35-4643c4951ddc)
 
+Student započinje slijed pritiskom na gumb "Ostavi recenziju", sustav tada provjerava ima li narudžbi za recenziju. Ako ima on nju prikazuje i student ostavlja recenziju, odnosno ocjene za okus, količinu i dodatni komentar. Pritiskom na gumb "Recenziraj" unosi se nova recenzija i uspostavlja veza s bazom podataka. Nakon uspostave veze, recenzija se dodaje u repozitorij recenzija i pohranjuje u bazu podataka nakon čega se veza prekida. Ukoliko je recenzija unesena student dobije poruku o unesenoj recenziji, a u suprotnom nema unesene recenzije.
 ## 2.2.4. Dijagram aktivnosti Ocjenjivanje narudžbe
 ![aktivnost1_novo](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/32f82466-aa29-48cf-923e-13932e083bee)
 
@@ -70,7 +72,9 @@ Alternativni proces | (1') Studenti ne recenziraju narudžbe unutar 24 sata od n
 ![pi8 drawio](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/ad437d0f-20f6-49e1-8b98-a4a042f6feb7)
 
 ## 2.3.3. Dijagram slijeda Izvještaj o kvaliteti menze
+![ds1](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/2434af72-328f-4c5e-b19d-f9c3a99c9f5b)
 
+Zaposlenik menze se prijavljuje u sustav, a sustav mu nudi prikaz svih dostupnih izvješća. Zaposlenik bira Izvještaj o kvaliteti menze nakon čega sustav prikazuje sve recenzije u repozitoriju i uspostavlja se veza s bazom podataka. Baza podataka dohvaća sve recenzije ako ih ima i prekida se veza s njom. Nakon toga se izrađuje izvješće na temelju recenzija koje se prikazuje u sustavu zaposleniku.
 ## 2.3.4. Dijagram aktivnosti Izvještaj o kvaliteti menze
 ![dijagram aktivnosti 2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/e293cbc2-7054-4fd6-a0c4-014fe8d69c0e)
 
