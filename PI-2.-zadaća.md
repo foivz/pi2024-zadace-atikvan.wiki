@@ -59,7 +59,8 @@ Alternativni proces | (1') Studenti ne recenziraju narudžbe unutar 24 sata od n
 
 ## 2.3.2. Skice ekrana uključenih u Izvještaj o kvaliteti menze
 ![p10png](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/c29dddb7-8e95-4340-b496-009fcd3b7f84)
-![pi8 drawio](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/d9af6744-9876-4a11-838b-73eedffe207e)
+
+![pi8 drawio](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/ad437d0f-20f6-49e1-8b98-a4a042f6feb7)
 
 ## 2.3.3. Dijagram slijeda Izvještaj o kvaliteti menze
 
