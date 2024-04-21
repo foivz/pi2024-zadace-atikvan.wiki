@@ -42,12 +42,12 @@ Alternativni proces |  (1-6) Kao standardni proces, (6') Student ne recenzira na
 
 # 2.3. Specifikacija slučaja korištenja Izvještaj o studentskim recenzijama
 
-## 2.3.1. Detaljna specifikacija slučaja korištenja Izvještaj o studentskim recenzijama 
+## 2.3.1. Detaljna specifikacija slučaja korištenja Izvještaj o kvaliteti menze
  
 Naziv| Opis
 -|-
-Naziv | Izvještaj o studentskim recenzijama.
-Kratki opis | Sustav izrađuje izvještaj o studentskim recenzijama u obliku statistike na temelju u bazu pohranjenih studentskih recenzija narudžbi. Nakon izrade izvještaja, njime se koriste zaposlenici menze. Oni prema izvještaju mogu donijeti nove odluke za poboljšanje menze.
+Naziv | Izvještaj o kvaliteti menze
+Kratki opis | Sustav izrađuje izvještaj o kvaliteti menze u obliku statistike na temelju u bazu pohranjenih studentskih recenzija narudžbi. Nakon izrade izvještaja, njime se koriste zaposlenici menze. Oni prema izvještaju mogu donijeti nove odluke za poboljšanje menze.
 Sudionici | Studenti, zaposlenici menze.
 Okidači | Studenti recenziraju narudžbe u sustavu koje nadalje sustav pretvara u izvještaj.
 Preduvjet | Sustav je u bazu podataka pohranio studentske recenzije.
@@ -57,16 +57,16 @@ Stanje sustava nakon pojave iznimke | Sustav ne izrađuje izvještaj o studentsk
 Standardni proces | (1) Studenti recenziraju narudžbe unutar 24 sata od njezinog posluživanja. (2) U bazu podataka sustava pohranjuju se novi podaci. (3) Na temelju recenzija, sustav izrađuje izvještaj o studentskim recenzijama. (4) Zaposlenici menze  koristite se izvještajima u svrhu poboljšanja kvalitete i rada.
 Alternativni proces | (1') Studenti ne recenziraju narudžbe unutar 24 sata od njezinog posluživanja. (2')  U bazu podataka sustava se ne pohranjuju novi podaci. (3') Sustav ne izrađuje novi izvještaj jer nema prethodni preduvjet. (4') Zaposlenici menze ne mogu se koristiti izvještajima u svrhu poboljšanja kvalitete i rada.
 
-## 2.3.2. Skice ekrana uključenih u Izvještaj o studentskim recenzijama
+## 2.3.2. Skice ekrana uključenih u Izvještaj o kvaliteti menze
 ![p10png](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/c29dddb7-8e95-4340-b496-009fcd3b7f84)
 ![pi8 drawio](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/d9af6744-9876-4a11-838b-73eedffe207e)
 
-## 2.3.3. Dijagram slijeda Izvještaj o studentskim recenzijama
+## 2.3.3. Dijagram slijeda Izvještaj o kvaliteti menze
 
-## 2.3.4. Dijagram aktivnosti Izvještaj o studentskim recenzijama
+## 2.3.4. Dijagram aktivnosti Izvještaj o kvaliteti menze
 ![dijagram aktivnosti 2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/e293cbc2-7054-4fd6-a0c4-014fe8d69c0e)
 
-## 2.3.5. Dijagram klasa Izvještaj o studentskim recenzijama
+## 2.3.5. Dijagram klasa Izvještaj o kvaliteti menze
 ![dijagram klasa 2](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/465ec641-7151-421e-87fd-6157736c535b)
 
 # 2.4. Kompletan dijagram klasa
