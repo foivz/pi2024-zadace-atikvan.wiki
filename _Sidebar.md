@@ -1,7 +1,7 @@
 # Sadržaj
 # 2.1. [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-atikvan/wiki/PI-2.-zada%C4%87a#21-opis-slu%C4%8Dajeva-kori%C5%A1tenja)
 # 2.2. [Specifikacija slučaja korištenja Ocjenjivanje narudžbe](https://github.com/foivz/pi2024-zadace-atikvan/wiki/PI-2.-zada%C4%87a#22-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-ocjenjivanje-narud%C5%BEbe)
-## 1.2. [Opseg](https://github.com/foivz/pi2024-zadace-atikvan/wiki#12-opseg)
+## 2.2.1. [Detaljna specifikacija slučaja Ocjenjivanje narudžbe](https://github.com/foivz/pi2024-zadace-atikvan/wiki/PI-2.-zada%C4%87a#221-detaljna-specifikacija-slu%C4%8Daja-ocjenjivanje-narud%C5%BEbe)
 ## 1.3. [Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-atikvan/wiki#13-definicije-akronimi-i-skra%C4%87enice)
 ## 1.4. [Reference](https://github.com/foivz/pi2024-zadace-atikvan/wiki#14reference)
 ## 1.5. [Struktura dokumenta](https://github.com/foivz/pi2024-zadace-atikvan/wiki#15-struktura-dokumenta)
