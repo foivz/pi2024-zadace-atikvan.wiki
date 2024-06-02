@@ -87,7 +87,7 @@ Interakciju u dijagramu aktivnosti započinje zaposlenik menze prijavom u sustav
  Dijagram klasa Izvještaj o kvaliteti menze sadrži četiri klase. Kao i u prethodnom dijagramu klasa, između klasa Osoba i Zaposlenik imamo generalizacije jer je klasa Osoba poopćenje. Klasa zaposlenik zahtjeva nove izvještaje koji prikazuju jelo i njegovu ocjenu na temelju pohranjenih recenzija u repozitoriju.
 
 # 2.4. Kompletan dijagram klasa
-![nova klasa3](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/8286b7d1-c096-4110-8699-321cc57bbd0c)
+![image](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/9b74a758-7929-466f-954b-297c95d876fa)
 
 
 # 2.5. Kompletan model podataka (ERA dijagram)
