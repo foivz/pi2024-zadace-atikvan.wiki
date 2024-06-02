@@ -45,7 +45,8 @@ Interakciju u dijagramu aktivnosti započinje student. On u sustavu odabire jeda
 
 
 ## 2.2.5. Dijagram klasa Ocjenjivanje narudžbe
-![nova_klasa1](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/0cb2afcd-a37f-4335-96cd-1bfd8548bfa1)
+![image](https://github.com/foivz/pi2024-zadace-atikvan/assets/162182089/0d8f1716-4e7a-4e08-b9d8-3c81a9a7f434)
+
 
 Dijagram klasa Ocjenjivanje narudžbe sadrži 6 klasa podataka.  Između klase Osoba i Student imamo generalizaciju jer je klasa Osoba poopćenje. Klasa Student sadrži JMBAG i lozinku jer student pri ulasku u sustav se mora registrirati. Nakon registracije on ostavlja recenziju koja ne bi postojala bez da ju student stvori. Recenziju ostavlja na temelju zadovoljstva svoje narudžbe koja se sastoji od jednog odabranog menija. Ukoliko recenzija postoji, ona se dohvaća i sprema u repozitorij s recenzijama.
 
